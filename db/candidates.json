@@ -1,0 +1,18 @@
+{
+  "candidates": [
+    {
+      "id": "ed885919-5b05-4f2b-89c4-52544f8d4638",
+      "name": "Yadnesh",
+      "email": "yadnesh@gmail.com",
+      "phone": "+911234567891",
+      "position": "HR Manager",
+      "applicationDate": "2026-03-30",
+      "interviewDate": "2026-04-01",
+      "status": "Interview Pending",
+      "salary": 2000000,
+      "notes": "",
+      "createdAt": "2026-03-30T05:53:34.959Z",
+      "updatedAt": "2026-03-30T05:53:34.959Z"
+    }
+  ]
+}
